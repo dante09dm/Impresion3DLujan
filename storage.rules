@@ -1,0 +1,13 @@
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Catálogo público: imágenes y modelos GLB se leen sin auth
+    match /products/{allPaths=**} {
+      allow read: if true;
+      allow write: if request.auth != null;
+    }
+    // Resto: solo autenticados
+    match /{allPaths=**} {
+      allow read, write: if request.auth != null;
+    }
+  }
+}

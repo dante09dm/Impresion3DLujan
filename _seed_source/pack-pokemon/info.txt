@@ -1,0 +1,13 @@
+nombre: Pack Pokémon
+precio: 30000
+categoria: Figuras
+destacado: si
+recomendado: si
+
+modelos: Gengar, Aerodactyl, Mewtwo, Snorlax
+
+descripcion:
+Pack de 4 figuras Pokémon impresas en 3D: Gengar, Aerodactyl, Mewtwo y Snorlax.
+Pasá el mouse por el visor 3D para ver cada figura y elegir tu favorito del pack.
+PLA de alta calidad, acabado prolijo. Elegís los colores al hacer el pedido.
+Retiro en Luján.

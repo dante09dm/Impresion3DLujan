@@ -1,0 +1,17 @@
+node_modules/
+
+# Variables de entorno (claves de Firebase, Stripe, etc.)
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+firebase-debug.log
+firestore-debug.log
+database-debug.log
+
+# Service account / claves privadas
+serviceAccount.json
+service-account.json
+*.private-key.json
